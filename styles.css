@@ -1,0 +1,113 @@
+:root{
+  --page:#fdfcfb;
+  --ink:#4d3533;
+  --ink2:rgba(77,53,51,.7);
+  --ink3:rgba(77,53,51,.5);
+  --hairline:rgba(77,53,51,.1);
+  --teal:#73a89a;
+  --display:Georgia,"Times New Roman",serif;
+  --text:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--page);color:var(--ink);font-family:var(--text);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.page{max-width:760px;margin:0 auto;padding:18px 16px 40px}
+h1,h2,h3,.hero-name,.contact-name{font-family:var(--display);font-weight:400;letter-spacing:-.02em}
+h1{font-size:30px;line-height:1.1;margin:0}
+h2{font-size:21px;line-height:1.2;margin:4px 0 14px}
+h3{font-size:21px;line-height:1.15;margin:8px 0 0}
+.kicker{margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+
+/* Обложка */
+.hero{position:relative;overflow:hidden;border-radius:24px;padding:30px 22px 32px;color:#fff;
+  background:linear-gradient(168deg,#211a1c 0%,#342a2b 54%,#4b3b34 100%);
+  box-shadow:0 18px 44px rgba(37,31,33,.18)}
+.hero-art{position:absolute;inset:0}
+.hero-art svg{display:block;width:100%;height:100%}
+.hero-copy{position:relative}
+.hero-kicker{margin:0 0 14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.hero-name{margin:0;font-size:34px;line-height:1;letter-spacing:-.03em}
+.hero-line{margin:12px 0 0;font-size:14px;line-height:1.35;color:rgba(255,255,255,.88)}
+.hero-phone{display:inline-block;margin:14px 0 0;font-size:16px;font-weight:600;color:#fff;text-decoration:none;
+  font-variant-numeric:tabular-nums;box-shadow:inset 0 -1px 0 rgba(255,255,255,.45)}
+.hero-services{margin:26px 0 0;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.92)}
+
+/* Вступление */
+.intro{margin:26px 0 0}
+.fact{margin:8px 0 0;font-size:13px;color:var(--ink3)}
+.lede{margin:14px 0 0;font-size:15px;line-height:1.5;color:var(--ink2)}
+
+/* Фильтры */
+.filters{margin:28px 0 0;padding-top:20px;border-top:1px solid var(--hairline)}
+.chip-group{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.chip-label{min-width:56px;font-size:12px;color:var(--ink3)}
+.chip{font:inherit;font-size:13px;line-height:1;padding:9px 13px;border-radius:999px;border:1px solid var(--hairline);
+  background:#fff;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.count{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0 0;font-size:13px;color:var(--ink2)}
+.reset{font:inherit;font-size:13px;padding:7px 12px;border-radius:999px;border:1px solid var(--hairline);background:transparent;color:var(--ink);cursor:pointer}
+.callout{margin:16px 0 0;padding:14px 16px;border-radius:14px;background:#f6f2ef;border:1px solid var(--hairline)}
+.callout p{margin:0;font-size:14px;color:var(--ink2)}
+.callout-title{margin:0 0 4px!important;font-weight:600;color:var(--ink)!important}
+
+/* Разделы и объекты */
+.section{margin:34px 0 0;padding-top:20px;border-top:1px solid var(--hairline)}
+.list{display:flex;flex-direction:column;gap:36px}
+.object{padding-top:4px}
+.reel{margin:0 0 16px;display:flex;justify-content:center}
+.reel video{display:block;width:100%;max-width:340px;aspect-ratio:9/16;height:auto;object-fit:cover;
+  border-radius:18px;background:#1b1517;box-shadow:0 12px 28px rgba(37,31,33,.16)}
+.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+.strip img{width:76%;max-width:300px;flex:0 0 auto;aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:12px;
+  scroll-snap-align:start;cursor:zoom-in;background:#efeae6}
+.meta{display:flex;gap:10px;align-items:baseline;margin:16px 0 0}
+.num{font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.deal{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+.addr{margin:5px 0 0;font-size:14px;line-height:1.35;color:var(--ink2)}
+.price{margin:14px 0 0;font-size:22px;line-height:1.2;font-weight:600;color:var(--teal);font-variant-numeric:tabular-nums}
+.price-note{margin:5px 0 0;font-size:13px;line-height:1.35;color:var(--ink2)}
+.facts{margin:16px 0 0;border-top:1px solid var(--hairline)}
+.facts div{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--hairline)}
+.facts dt{flex:0 0 44%;font-size:13px;color:var(--ink3)}
+.facts dd{margin:0;font-size:14px}
+
+/* Кнопки */
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{flex:1 1 140px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;
+  border-radius:12px;border:1px solid var(--hairline);background:#fff;color:var(--ink);font-size:14px;font-weight:600;
+  text-decoration:none}
+.btn-primary{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn:active{transform:translateY(1px)}
+
+/* Контакты */
+.contacts{margin:36px 0 0;padding-top:20px;border-top:1px solid var(--hairline)}
+.contact-name{margin:8px 0 0;font-size:22px}
+.contact-role{margin:4px 0 0;font-size:14px;color:var(--ink2)}
+.contact-phone{margin:12px 0 0;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.closing{margin:28px 0 0;padding-top:18px;border-top:1px solid var(--hairline);font-size:12px;line-height:1.5;color:var(--ink3)}
+
+/* Просмотр фото */
+.lightbox{position:fixed;inset:0;z-index:20;background:rgba(24,19,20,.95);display:flex;align-items:center;justify-content:center}
+.lightbox[hidden]{display:none}
+.lightbox img{max-width:94vw;max-height:86vh;border-radius:10px}
+.lb-close,.lb-prev,.lb-next{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:999px;
+  width:44px;height:44px;font-size:22px;line-height:1;cursor:pointer}
+.lb-close{top:16px;right:16px}
+.lb-prev{left:12px;top:50%;margin-top:-22px}
+.lb-next{right:12px;top:50%;margin-top:-22px}
+.lb-count{position:absolute;bottom:22px;left:0;right:0;margin:0;text-align:center;color:#fff;font-size:13px;font-variant-numeric:tabular-nums}
+
+@media (min-width:768px){
+  .page{padding:24px 24px 56px}
+  .hero{padding:46px 48px 50px}
+  .hero-name{font-size:56px}
+  .hero-line{font-size:16px}
+  .hero-services{font-size:12px}
+  h1{font-size:38px}
+  .chip-group{flex-direction:row}
+  .strip img{width:calc(25% - 6px);max-width:none}
+  .reel{justify-content:flex-start}
+  .reel video{max-width:300px}
+  .btn{flex:0 1 200px}
+}
